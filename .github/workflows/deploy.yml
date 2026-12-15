@@ -11,23 +11,26 @@ jobs:
 
     permissions:
       contents: 'read'
-      id-token: 'write'
 
     steps:
     - name: Checkout code
-      uses: actions/checkout@v3
-
-    - id: auth
-      uses: google-github-actions/auth@v1
-      with:
-        credentials_json: ${{ secrets.GCP_SA_KEY_BASE64 }}
+      uses: actions/checkout@v4
 
     - name: Set up Google Cloud SDK
-      uses: google-github-actions/setup-gcloud@v1
+      uses: google-github-actions/setup-gcloud@v2
       with:
         project_id: my-app-66312
+
+    - name: Activate Google Cloud service account
+      env:
+        GCP_SA_KEY_BASE64: ${{ secrets.GCP_SA_KEY_BASE64 }}
+      run: |
+        test -n "$GCP_SA_KEY_BASE64"
+        echo "$GCP_SA_KEY_BASE64" | base64 --decode > /tmp/gcp-key.json
+        gcloud auth activate-service-account --key-file=/tmp/gcp-key.json
+        rm -f /tmp/gcp-key.json
 
     - name: Sync files to GCS
       run: |
         gsutil -m rsync -r ./ gs://www.stojangasic.com/
-        gsutil -m setmeta -h "Cache-Control:no-cache,max-age=0" $(gsutil ls gs://www.stojangasic.com/**)
+        gsutil -m setmeta -h "Cache-Control:no-cache,max-age=0" $(gsutil ls gs://www.stojangasic.com/**/*.html gs://www.stojangasic.com/*.html)

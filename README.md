@@ -3,6 +3,17 @@
 Este repositorio contiene el código de mi sitio estático. Se despliega de forma
 automática a un bucket de Google Cloud Storage mediante GitHub Actions.
 
+## Desarrollo local
+
+No requiere compilación ni dependencias:
+
+```bash
+python3 -m http.server 8080
+```
+
+Abre `http://localhost:8080/`. Los enlaces internos y las rutas de las
+demostraciones se sirven desde el directorio raíz del repositorio.
+
 ## Seguridad y control de costos
 
 Para proteger la infraestructura y minimizar los gastos se recomienda:
@@ -43,7 +54,8 @@ estadísticas.
 2. El bucket es público y se sirve a través de un balanceador de carga y Cloud
    DNS. Consulta `ARCHITECTURE.md` para más detalles.
 3. Para que el workflow funcione debes añadir en la configuración del repositorio
-   el secreto `GCP_SA_KEY_BASE64` con las credenciales de servicio en base64.
+   el secreto `GCP_SA_KEY_BASE64` con el archivo JSON de la cuenta de servicio
+   convertido a base64.
 
 ## Publicar este repositorio con GitHub Pages
 
