@@ -3,8 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Stojan Gasic</title>
-  <meta name="description" content="Tech Architect and Digital Transformation Consultant" />
+  <title>Stojan Gasic Brieva | Arquitecto Tecnológico</title>
+  <meta name="description" content="Portafolio de Stojan Gasic Brieva: arquitectura tecnológica, transformación digital, cloud, IA y desarrollo de software." />
+  <meta name="author" content="Stojan Gasic Brieva" />
+  <meta name="theme-color" content="#312e81" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Stojan Gasic Brieva | Arquitecto Tecnológico" />
+  <meta property="og:description" content="Arquitectura tecnológica, transformación digital, cloud, IA y desarrollo de software." />
+  <meta property="og:url" content="https://www.stojangasic.com/" />
+  <link rel="canonical" href="https://www.stojangasic.com/" />
   <!-- Tailwind CSS CDN -->
   <script src="extras/tailwind.js" defer></script>
   <!-- Google Analytics -->
@@ -104,7 +111,7 @@
         <div class="flex justify-between items-center py-4">
           <div class="text-2xl font-bold tracking-tight">Stojan Gasic</div>
           <!-- Botón hamburguesa visible en móvil -->
-          <button id="menu-toggle" class="md:hidden focus:outline-none">
+          <button id="menu-toggle" class="md:hidden focus:outline-none" type="button" aria-label="Abrir navegación" aria-controls="mobile-menu" aria-expanded="false">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                 d="M4 6h16M4 12h16M4 18h16"></path>
@@ -255,7 +262,7 @@
               <div class="space-y-4">
                 <div class="flex items-center gap-4 p-3 rounded-md bg-indigo-900 bg-opacity-40 hover:bg-opacity-60 transition-all">
                   <span>📧</span>
-                  <span>stojangasic@gmail.com</span>
+                  <a class="text-indigo-200 hover:text-white hover:underline" href="mailto:stojangasic@gmail.com">stojangasic@gmail.com</a>
                 </div>
                 <div class="flex items-center gap-4 p-3 rounded-md bg-indigo-900 bg-opacity-40 hover:bg-opacity-60 transition-all">
                   <span>📞</span>
@@ -343,6 +350,42 @@
             improvements: ["Servicios por paquetes de valor", "Prototipos y POC para validar antes de invertir", "Videojuego propio publicado como carta de presentación"],
             link: "singame/index.html",
             featured: true
+          },
+          {
+            title: "Kamia",
+            description: "Plataforma para recopilar cámaras de seguridad y analizar vídeo con IA, orientada a detectar flujo de personas y vehículos.",
+            tech: "React · Firebase · IA · JavaScript",
+            status: "En evolución",
+            impact: "Fundación para vídeo analítico urbano",
+            improvements: ["Seguridad de acceso con Firebase", "Arquitectura modular por servicios", "Evaluación y medición de modelos"],
+            link: "https://github.com/stojangb/kamia"
+          },
+          {
+            title: "Rocket Jump Boy",
+            description: "Port moderno del clásico Jump Boy para Java, con versión web y ejecutable para Windows.",
+            tech: "Java · WebAssembly · GitHub Pages",
+            status: "Demo disponible",
+            impact: "Preservación y accesibilidad de software clásico",
+            improvements: ["Port moderno adaptable", "Versiones web y Windows", "Controles táctiles y documentación"],
+            link: "https://github.com/stojangb/rocket-jump-boy-legacy"
+          },
+          {
+            title: "GestiApp",
+            description: "Plataforma de gestión para empresas con clientes, recordatorios, ventas, productos y estadísticas.",
+            tech: "PHP · Bases de datos · Estadística",
+            status: "Proyecto publicado",
+            impact: "Operación y seguimiento empresarial",
+            improvements: ["Centralización de datos comerciales", "Búsquedas personalizadas", "Reportes periódicos"],
+            link: "https://github.com/stojangb/gestiapp"
+          },
+          {
+            title: "Bitcoin bayesiano",
+            description: "Estudio reproducible que evalúa predicción de variaciones de Bitcoin mediante regresión bayesiana y validación walk-forward.",
+            tech: "Python · Estadística bayesiana · Datos de mercado",
+            status: "Estudio reproducible",
+            impact: "Experimentación financiera honesta",
+            improvements: ["Datos y método documentados", "Evaluación fuera de muestra", "Limitaciones y hipótesis claras"],
+            link: "https://github.com/stojangb/Bayesian-Regression-and-Bitcoin"
           }
         ],
         contact: "📞 Contacto",
@@ -402,6 +445,42 @@
             improvements: ["Value-package service framing", "Prototypes and POCs to validate before investing", "Own video game shipped as portfolio proof"],
             link: "singame/index.html",
             featured: true
+          },
+          {
+            title: "Kamia",
+            description: "Platform for ingesting security-camera feeds and analyzing video with AI to understand people and vehicle flows.",
+            tech: "React · Firebase · AI · JavaScript",
+            status: "In development",
+            impact: "Foundation for urban video analytics",
+            improvements: ["Firebase access security", "Modular service architecture", "Model evaluation and measurement"],
+            link: "https://github.com/stojangb/kamia"
+          },
+          {
+            title: "Rocket Jump Boy",
+            description: "Modern port of the classic Jump Boy Java ME game, with a web version and a Windows executable.",
+            tech: "Java · WebAssembly · GitHub Pages",
+            status: "Demo available",
+            impact: "Preservation and access to classic software",
+            improvements: ["Adaptive modern port", "Web and Windows builds", "Touch controls and documentation"],
+            link: "https://github.com/stojangb/rocket-jump-boy-legacy"
+          },
+          {
+            title: "GestiApp",
+            description: "Business management platform for customers, reminders, sales, products, and recurring statistics.",
+            tech: "PHP · Databases · Analytics",
+            status: "Published project",
+            impact: "Centralized business operations",
+            improvements: ["Centralized commercial data", "Custom searches", "Periodic reporting"],
+            link: "https://github.com/stojangb/gestiapp"
+          },
+          {
+            title: "Bayesian Bitcoin",
+            description: "Reproducible study evaluating Bitcoin price-variation prediction with Bayesian regression and walk-forward validation.",
+            tech: "Python · Bayesian statistics · Market data",
+            status: "Reproducible study",
+            impact: "Honest financial experimentation",
+            improvements: ["Documented data and method", "Out-of-sample evaluation", "Clear limitations and hypotheses"],
+            link: "https://github.com/stojangb/Bayesian-Regression-and-Bitcoin"
           }
         ],
         contact: "📞 Contact",
@@ -643,6 +722,10 @@
 
 
     function openProject(link) {
+      if (/^https?:\/\//.test(link)) {
+        window.open(link, '_blank', 'noopener,noreferrer');
+        return;
+      }
       window.location.href = link;
     }
 
@@ -837,7 +920,9 @@
       });
       document.getElementById("menu-toggle").addEventListener("click", () => {
         const mobileMenu = document.getElementById("mobile-menu");
+        const menuToggle = document.getElementById("menu-toggle");
         mobileMenu.classList.toggle("hidden");
+        menuToggle.setAttribute("aria-expanded", String(!mobileMenu.classList.contains("hidden")));
       });
       document.getElementById("close-modal").addEventListener("click", closeProject);
       window.addEventListener('hashchange', () => {
